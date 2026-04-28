@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brazilian E-Commerce — Dashboard Big Data</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f0f2f5; color: #333; }
+        
+        header {
+            background: linear-gradient(135deg, #1F4E79, #2E75B6);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        header h1 { font-size: 28px; margin-bottom: 8px; }
+        header p { font-size: 14px; opacity: 0.85; }
+
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background: #1F4E79;
+            padding: 15px;
+            flex-wrap: wrap;
+        }
+        .stat {
+            text-align: center;
+            color: white;
+        }
+        .stat .number { font-size: 22px; font-weight: bold; color: #90CAF9; }
+        .stat .label { font-size: 12px; opacity: 0.8; }
+
+        .container { max-width: 1200px; margin: 30px auto; padding: 0 20px; }
+
+        .kpi-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .kpi-card h2 {
+            color: #1F4E79;
+            font-size: 20px;
+            margin-bottom: 8px;
+            border-left: 4px solid #2E75B6;
+            padding-left: 12px;
+        }
+        .kpi-card p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+            padding-left: 16px;
+        }
+        .kpi-card img {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .insight {
+            background: #EBF3FB;
+            border-left: 4px solid #2E75B6;
+            padding: 12px 16px;
+            margin-top: 15px;
+            border-radius: 0 8px 8px 0;
+            font-size: 14px;
+            color: #1F4E79;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 13px;
+            border-top: 1px solid #ddd;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1> Brazilian E-Commerce — Dashboard Big Data</h1>
+    <p>Analyse réalisée avec Apache Spark (PySpark) | ISAMM 2025/2026 | Eya Touati</p>
+</header>
+
+<div class="stats-bar">
+    <div class="stat">
+        <div class="number">99 441</div>
+        <div class="label">Commandes totales</div>
+    </div>
+    <div class="stat">
+        <div class="number">96 478</div>
+        <div class="label">Commandes livrées</div>
+    </div>
+    <div class="stat">
+        <div class="number">112 650</div>
+        <div class="label">Produits commandés</div>
+    </div>
+    <div class="stat">
+        <div class="number">104 162</div>
+        <div class="label">Avis clients</div>
+    </div>
+    <div class="stat">
+        <div class="number">1.5M</div>
+        <div class="label">Lignes analysées</div>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="kpi-card">
+        <h2> KPI 1 — Chiffre d'affaires mensuel</h2>
+        <p>Évolution du chiffre d'affaires par mois sur la période 2016-2018</p>
+        <img src="/static/kpi1_ca_mois.png" alt="CA par mois">
+        <div class="insight">
+             <strong>Insight :</strong> Novembre 2017 enregistre le pic maximum avec 987 765 R$ — 
+            correspondant à la période des fêtes et du Black Friday au Brésil.
+        </div>
+    </div>
+
+    <div class="kpi-card">
+        <h2> KPI 2 — Top 10 catégories de produits</h2>
+        <p>Les catégories les plus commandées sur la plateforme Olist</p>
+        <img src="/static/kpi2_top_categories.png" alt="Top catégories">
+        <div class="insight">
+             <strong>Insight :</strong> La catégorie <strong>bed_bath_table</strong> domine avec 11 115 commandes,
+            suivie de <strong>health_beauty</strong> avec 9 670 commandes.
+        </div>
+    </div>
+
+    <div class="kpi-card">
+        <h2> KPI 3 — Satisfaction clients par état</h2>
+        <p>Note moyenne des avis clients par état brésilien (Top 10)</p>
+        <img src="/static/kpi3_satisfaction.png" alt="Satisfaction clients">
+        <div class="insight">
+             <strong>Insight :</strong> L'état de <strong>São Paulo (SP)</strong> obtient la meilleure note 
+            avec 4.25/5 sur 40 484 avis — le plus grand marché e-commerce du Brésil.
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    Projet Big Data — ISAMM 2025/2026 | Encadré par M. Mohamed Hmiden | Réalisé par Eya Touati
+</footer>
+
+</body>
+</html>
